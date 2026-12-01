@@ -25,7 +25,7 @@
     "css-loader": "^7.1.5",
     "css-minimizer-webpack-plugin": "^8.0.0",
     "eslint": "^8.57.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "mini-css-extract-plugin": "^2.10.2",
     "prettier": "^2.8.8",
     "sass": "^1.108.2",
