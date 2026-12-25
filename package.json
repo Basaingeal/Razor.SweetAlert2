@@ -32,7 +32,7 @@
     "sass-loader": "^17.2.0",
     "terser-webpack-plugin": "^5.6.1",
     "typescript": "^5.9.3",
-    "webpack": "^5.114.1",
+    "webpack": "^5.114.2",
     "webpack-cli": "^7.3.3"
   },
   "dependencies": {
